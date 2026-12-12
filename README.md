@@ -9,7 +9,7 @@ Felix Ogon · AMBER Lab, Caltech (Prof. Aaron D. Ames)
 
 ## Overview
 
-Most humanoid ball experiments rely on an external **motion capture system** to tell the robot where the ball is. That works in a lab, but nowhere else.
+Most humanoid ball experiments rely on an external **motion capture system** to tell the robot where the ball is. 
 
 **Neuer** is a goalkeeper for the Unitree G1 that does it alone: the robot **sees a shot coming with its own head camera**, predicts where the ball will cross the goal line, and moves to block it. No external sensors.
 
