@@ -1,6 +1,6 @@
 """Classical baseline: find the ball by its colour. No learning involved.
 
-Pipeline (Blake's board: IM -> colour -> fit circle to px -> done):
+Pipeline (image -> colour mask -> circle fit):
 
 1. Blur slightly to remove sensor noise.
 2. Convert BGR -> HSV. In HSV, "which colour" (Hue) is separated from

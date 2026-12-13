@@ -4,7 +4,7 @@
 
 Reads  results/raw/<clip>/<method>.csv  + each clip's labels.json / meta.json
 Writes results/per_clip.csv              every metric, every clip x method
-       results/RESULTS.md                the tables to show Blake / put in the README
+       results/RESULTS.md                summary, noise model and per-test tables
        results/recall_vs_distance.png
        results/latency.png
 """
